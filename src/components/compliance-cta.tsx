@@ -150,7 +150,7 @@ export const ComplianceCta = ({ title, subtitle }: ComplianceCtaProps) => {
                 className="h-14 text-base px-6 border-2 border-primary-foreground bg-transparent text-primary-foreground hover:bg-primary-foreground hover:text-primary font-semibold"
               >
                 <a
-                  href="https://onboarding.defenddenmark.dk/"
+                  href="https://join.hackpod.com/"
                   rel="noopener noreferrer"
                 >
                   <CalendarDays className="mr-2 h-5 w-5" aria-hidden="true" />
